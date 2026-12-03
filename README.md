@@ -27,7 +27,7 @@ Bridging business, technology and innovation to turn complex business challenges
 | AI-assisted KYC & Onboarding | Banking transformation — streamlining client onboarding and reducing manual interventions |
 | London Market Insurance Products | Product ownership and transformation across specialty insurance, underwriting workflows and policy administration systems |
 
-
+### Currently Working
 **Revenue Guard AI** — Independent AI product in development.
 
 Exploring how AI agents can identify potential revenue leakage, investigate financial discrepancies and support revenue assurance.
