@@ -28,9 +28,9 @@ Bridging business, technology and innovation to turn complex business challenges
 | London Market Insurance Products | Product ownership and transformation across specialty insurance, underwriting workflows and policy administration systems |
 
 
-### Currently Building
+**Revenue Guard AI** — Independent AI product in development.
 
-**Revenue Guard AI** — Revenue Guard AI — exploring how AI agents can identify revenue leakage, investigate discrepancies and support business decision-making.
+Exploring how AI agents can identify potential revenue leakage, investigate financial discrepancies and support revenue assurance.
 
 ### Connect
 
