@@ -23,14 +23,14 @@ Bridging business, technology and innovation to turn complex business challenges
 
 | Project | Focus |
 |---|---|
-| Revenue Guard AI | AI-powered revenue leakage detection |
-| Intelligent Claims Assistant | Insurance workflow automation |
-| AI-powered KYC | Client onboarding and risk workflows |
-| Enterprise Risk Intelligence | Risk and controls analytics |
+| Revenue Guard AI | Independent AI product in development — AI-assisted revenue leakage detection|
+| AI-assisted KYC & Onboarding | Banking transformation — streamlining client onboarding and reducing manual interventions |
+| London Market Insurance Products | Product ownership and transformation across specialty insurance, underwriting workflows and policy administration systems |
+
 
 ### Currently Building
 
-**Revenue Guard AI** — exploring how AI agents can identify revenue leakage, analyse discrepancies and support business decision-making.
+**Revenue Guard AI** — Revenue Guard AI — exploring how AI agents can identify revenue leakage, investigate discrepancies and support business decision-making.
 
 ### Connect
 
