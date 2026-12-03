@@ -4,7 +4,7 @@
 
 Bridging business, technology and innovation to turn complex business challenges into practical digital and AI-powered solutions.
 
-15 years of experience across financial services, spanning banking, insurance, product management and enterprise transformation.
+15 years of experience across banking, insurance and financial services, with a focus on product management, enterprise transformation, data products and emerging AI solutions.
 
 ### Areas of Focus
 - AI Product Management & Forward Deployed Product Management
